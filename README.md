@@ -22,3 +22,6 @@ Implementation
 4. Deployed Application using demo-app.yaml
 5. Pushed The code changes to Git to Auto Sync with argoCD. Synced with the latest code commit.
 6. Added Demo-app-dev.yaml and Demo-app-prod.yaml to restructure and create multi-enviroment Application Setup.
+
+Author :
+Shraddha Saknure
