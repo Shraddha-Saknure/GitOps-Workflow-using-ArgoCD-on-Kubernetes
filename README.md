@@ -36,7 +36,7 @@ The overlays preserve the base ConfigMap data while applying environment-specifi
 
 ## Latest Argo CD health check
 
-Captured on 2026-12-06 in the local Kind cluster: both applications are Healthy and Synced.
+Captured on 2026-12-05 in the local Kind cluster: both applications are Healthy and Synced.
 
 ![Argo CD showing demo-app-dev and demo-app-prod as Healthy and Synced](screenshots/argocd-healthy-2026-12-06.png)
 
