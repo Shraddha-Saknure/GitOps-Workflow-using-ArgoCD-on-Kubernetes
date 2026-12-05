@@ -10,10 +10,10 @@ Mini Guide:
 4. Update versions via Git commits and observe changes.
   
 Deliverables: 
-1.Git repo with manifest files 
-2.ArgoCD screenshots showing sync in action 
-3.Video/notes explaining GitOps flow 
-4.Resume line: "Implemented GitOps pipeline using ArgoCD and Kubernetes"
+1. Git repo with manifest files 
+2. ArgoCD screenshots showing sync in action 
+3. Video/notes explaining GitOps flow 
+4. Resume line: "Implemented GitOps pipeline using ArgoCD and Kubernetes"
 
 Implementation
 1. Created Demo app for Argo CD with Deployment.yaml, service.yaml and configmap.yaml.
