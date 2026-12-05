@@ -34,5 +34,11 @@ kubectl kustomize applications\overlays\prod
 
 The overlays preserve the base ConfigMap data while applying environment-specific values. Prometheus loads the Argo CD alert rules from the `prometheus-argocd-alerts` ConfigMap.
 
+## Latest Argo CD health check
+
+Captured on 2026-12-06 in the local Kind cluster: both applications are Healthy and Synced.
+
+![Argo CD showing demo-app-dev and demo-app-prod as Healthy and Synced](screenshots/argocd-healthy-2026-12-06.png)
+
 Author :
 Shraddha Saknure
