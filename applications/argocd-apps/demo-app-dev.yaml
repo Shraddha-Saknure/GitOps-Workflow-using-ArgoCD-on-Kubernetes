@@ -1,0 +1,22 @@
+
+
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: demo-app-dev
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: "https://github.com/Shraddha-Saknure/GitOps-Workflow-using-ArgoCD-on-Kubernetes.git"
+    targetRevision: main
+    path: applications/overlays/dev 
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: dev 
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+    - CreateNamespace=true
