@@ -19,9 +19,20 @@ Implementation
 1. Created Demo app for Argo CD with Deployment.yaml, service.yaml and configmap.yaml.
 2. Installed Minikube and ArgoCD.
 3. Exposed Port 8080 to localhost to Use ArgoCD UI Dashboard.
-4. Deployed Application using demo-app.yaml
+4. Deployed the applications using `applications/argocd-apps/demo-app-dev.yaml` and `applications/argocd-apps/demo-app-prod.yaml`.
 5. Pushed The code changes to Git to Auto Sync with argoCD. Synced with the latest code commit.
-6. Added Demo-app-dev.yaml and Demo-app-prod.yaml to restructure and create multi-enviroment Application Setup.
+6. Added development and production overlays for a multi-environment application setup.
+
+## Validate the manifests
+
+Render each environment locally with Kustomize (included in `kubectl`):
+
+```powershell
+kubectl kustomize applications\overlays\dev
+kubectl kustomize applications\overlays\prod
+```
+
+The overlays preserve the base ConfigMap data while applying environment-specific values. Prometheus loads the Argo CD alert rules from the `prometheus-argocd-alerts` ConfigMap.
 
 Author :
 Shraddha Saknure

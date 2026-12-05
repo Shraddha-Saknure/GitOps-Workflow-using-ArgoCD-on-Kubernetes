@@ -7,23 +7,25 @@ resources:
 
 namespace: dev
 
-commonLabels:
-  enviroment: dev
+labels:
+  - includeSelectors: true
+    pairs:
+      environment: dev
 
 images:
   - name: nginx
     newTag: latest
 
-#dev-specific configuration
+# Development-specific configuration
 configMapGenerator:
   - name: app-config
-    behavior: replace
+    behavior: merge
     literals:
       - version=v1.0.0-dev
       - environment=development
       - debug=true
 
-#Single replica for dev
+# Single replica for development
 patches:
   - target:
       kind: Deployment

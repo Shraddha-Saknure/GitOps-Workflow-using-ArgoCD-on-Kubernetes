@@ -7,23 +7,25 @@ resources:
 
 namespace: prod
 
-commonLabels:
-  enviroment: prod
+labels:
+  - includeSelectors: true
+    pairs:
+      environment: prod
 
 images:
   - name: nginx
     newTag: "1.21"
 
-#dev-specific configuration
+# Production-specific configuration
 configMapGenerator:
   - name: app-config
-    behavior: replace
+    behavior: merge
     literals:
-      - version=v1.0.0-dev
+      - version=v1.0.0
       - environment=production
       - debug=false
 
-#More Replicas for Prod
+# More replicas for production
 patches:
   - target:
       kind: Deployment
