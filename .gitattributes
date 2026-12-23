@@ -1,0 +1,7 @@
+*.yaml linguist-detectable=true linguist-language=YAML
+*.yml linguist-detectable=true linguist-language=YAML
+
+*.md linguist-detectable=false linguist-documentation
+*.pdf linguist-detectable=false linguist-documentation
+
+screenshots/** linguist-detectable=false linguist-documentation
